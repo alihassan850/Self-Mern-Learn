@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.body{
+    width: 100vw;
+    height: 100vh;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background: #3d3d3d;
+    display: grid;
+    grid-template-columns: repeat(1, 200px);
+    grid-template-rows: repeat(4, 200px);
+    padding: 4rem;
+  
+
+}
+.item{
+    width: 100px;
+    height: 100px;
+    background: #16e45e;
+    border: 5px solid black;
+    gap: 1rem;
+}

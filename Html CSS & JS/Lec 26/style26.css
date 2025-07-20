@@ -1,0 +1,118 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    overflow: none;
+    background: #02000d;
+    background: linear-gradient(90deg, rgba(2, 0, 13, 1) 0%, rgba(222, 250, 250, 1) 0%, rgba(197, 197, 252, 1) 49%, rgba(211, 227, 224, 1) 87%);
+}
+
+#navList{
+    margin-left: 15px;
+    margin-right: 15px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    width: 100%;
+}
+.navContainer{
+    padding-left: 20px;
+    padding-right: 25px;
+    width: 100%;
+    width: 100vw;
+    min-height: 80px;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 23%, rgba(78, 202, 230, 1) 87%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#brandName{
+    font-size: 2.3rem;
+    color: #fff;
+}
+a{
+    text-decoration: none;
+      font-size: 2.2rem;
+      color: #fff;
+}
+
+#navItems{
+    display: flex;
+    gap: 40px;
+}
+
+.footerBox{
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 23%, rgba(78, 202, 230, 1) 87%); 
+    width: 100%;
+    height: 40px;
+    text-align: center;
+}   
+
+.footerBox p{
+     color: #fff;
+     font-size: 2rem;
+}
+
+.contentBox{
+    width: 50%;
+    margin: auto;
+    border: 1px solid black;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 2rem;
+    box-shadow: 1px 0 30px black;
+}
+
+.item{
+    display: flex;
+    justify-content: space-around;
+}
+.rightBox img{
+    width: 200px;
+    height: 250px;
+    border-radius: 20px;
+    transition: all 0.4s linear 0s;
+}
+
+.rightBox img:hover{
+    transform: scale(1.1);
+}
+
+.leftBox h2{
+    font-size: 1.7rem;
+}
+
+.ingBox{
+    font-size: 1.3rem;
+}
+
+.recipeBox{
+    font-size: 1.1rem;
+}
+
+/* .rightBox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(36, 34, 0, 0.713);
+} */
+
+.subHeading{
+    font-size: 1rem;
+}

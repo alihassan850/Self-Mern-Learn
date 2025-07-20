@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          
+        }
+        .box1{
+            width: 200px;
+            height: 200px;
+            background: rgb(231, 128, 10);
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            transition: all 0.7s 0s;
+        }
+        .box1:hover{
+            transform: scale(1.2, 1.3);
+        }
+
+        .box1 p{
+            font-size: 26px;
+        }
+
+        .box2{
+            width: 200px;
+            height: 200px;
+            background: rgb(20, 230, 237);
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            transition: all 0.7s 0s;
+        }
+        .box2:hover{
+            transform: rotate(12deg);
+        }
+
+        .box2 p{
+            font-size: 26px;
+        }
+
+        .box3{
+            width: 200px;
+            height: 200px;
+            background: rgb(238, 233, 102);
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            transition: all 0.7s 0s;
+        }
+        .box3:hover{
+            transform: skew(-20deg);
+        }
+
+        .box3 p{
+            font-size: 26px;
+        }
+        .box4{
+            width: 200px;
+            height: 200px;
+            background: rgb(238, 233, 102);
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            transition: all 0.7s 0s;
+        }
+        .box4:hover{
+            transform: translate(50px, 100px);
+        }
+
+        .box4 p{
+            font-size: 26px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box1">
+        <p>Scale function</p>
+    </div>
+    <div class="box2">
+        <p>Rotate function</p>
+        <p></p>
+    </div>
+    <div class="box3">
+        <p>Skew function</p>
+    </div>
+    <div class="box4">
+        <p>translate function</p>
+    </div>
+
+    </div>
+</body>
+</html>

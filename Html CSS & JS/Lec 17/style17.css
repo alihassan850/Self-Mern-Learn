@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background: #e6d27b;
+    border: 1px solid black;
+}
+.box1{
+    width: 350px;
+    height: 80px;
+    background: #26d687;
+    border: 1px solid red;
+    border-radius: 5px;
+    margin: 10px;
+    position: relative;
+    animation: 5s linear 1s infinite alternate none running rightMovement;
+  
+}
+
+@keyframes rightMovement {
+    from {
+        top: 0;
+        left: 0;
+    }
+
+    to {
+        top: 0;
+        left: 1100px;
+    }
+}
+
+.box2{
+    width: 350px;
+    height: 80px;
+    background: #26d687;
+    border: 1px solid red;
+    border-radius: 5px;
+    margin: 10px;
+    position: relative;
+    animation: 5s linear 1s infinite alternate-reverse none running leftMovement;
+  
+}
+
+@keyframes leftMovement {
+    from {
+        top: 380px;
+        left: 0;
+    }
+
+    to {
+        top: 380px;
+        left: 1100px;
+    }
+}
+
+.circle1{
+    width: 50px;
+    height: 50px;
+    border: 1px solid yellowgreen;
+    border-radius: 25px;
+    background: red;
+    position: relative;
+    animation: 5s linear 1s infinite alternate none running circleMovement;
+}
+@keyframes circleMovement{
+    0% {
+        top: 0%;
+        left: 5%;
+    }
+    25% {
+        top: 70%;
+        left: 75%;
+    }
+    50%{
+        top: 0%;
+        left: 75%;
+    }
+    100% {
+        top: 70%;
+        left: 5%;
+    }
+}
+
+.circle2{
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgb(226, 255, 131);
+    border-radius: 25px;
+    background: rgb(55, 169, 198);
+    position: relative;
+    animation: 5s linear 1s infinite alternate-reverse none running circleMovement;
+}
+@keyframes circleMovement{
+    0% {
+        top: 0%;
+        left: 5%;
+    }
+    25% {
+        top: 70%;
+        left: 75%;
+    }
+    50%{
+        top: 0%;
+        left: 75%;
+    }
+    100% {
+        top: 70%;
+        left: 5%;
+    }
+}
+
+.circle3{
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgb(226, 255, 131);
+    border-radius: 25px;
+    background: rgb(46, 180, 50);
+    position: relative;
+    animation: 5s linear 1s infinite alternate none running circleMovement;
+}
+@keyframes circleMovement{
+    0% {
+        top: 0%;
+        left: 5%;
+    }
+    25% {
+        top: 70%;
+        left: 75%;
+    }
+    50%{
+        top: 0%;
+        left: 75%;
+    }
+    100% {
+        top: 70%;
+        left: 5%;
+    }
+}

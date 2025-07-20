@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.home{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem 2rem;
+}
+.left-container{
+    width: 50%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.left-container img{
+    width: 70%;
+    height: 80%;
+    border-radius: 2rem;
+
+}

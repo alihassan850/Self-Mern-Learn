@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background: beige;
+
+            display: flex;
+            justify-content: center;   
+            align-items: center;
+        }
+
+        .card{
+            width: 360px;
+            height: 600px;
+            border-radius: 20px;
+            background: white;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .card img{
+            width: 100%;
+            height: 30%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+
+        .textBox{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+           width: 75%;
+           text-align: center;
+        }
+        .amountBox{
+            width: 80%;
+            height: 10%;
+            border-radius: 10px;
+            background: #77a9fe;
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .leftBox{
+            width: fit-content;
+            height: 100%;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .imgBox{
+            width: 2rem;
+        }
+
+        #paymentButton{
+            width: 80%;
+            height: 9%;
+            background: #1b086c;
+            color: white;
+            border-radius: 10px;
+
+            box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+        }
+
+        .cancelBox a{
+            text-decoration: none;
+            color: rgb(62, 62, 62);
+            font-size: large;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="Demon background.jpg" alt="">
+            <div class="textBox">
+                <h2>Summary</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus repellendus placeat similique, sed nemo reiciendis a iusto tempore expedita! Sint!</p>
+            </div>
+            <div class="amountBox">
+        
+                <div class="leftBox">
+                    <div class="imgBox">
+                        <img src="instagram.png" alt="">
+                    </div>
+                    <div class="textamountBox">
+                        <p>Amount</p>
+                        <p>$99.9/Year</p>
+                    </div>
+                </div>
+
+                <div class="rightBox">
+                    <a href="#">Change</a>
+                </div>
+            </div>
+            
+            <button id="paymentButton">Proceed to Payment </button>
+
+            <div class="cancelBox">
+                <a href="#">Cancel or</a>
+            </div>
+        
+        
+        </div>
+    </div>
+</body>
+</html>
